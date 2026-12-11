@@ -1,0 +1,28 @@
+
+{
+    "title": "HOCKEY DEVELOPMENT CAMP",
+    "subtitle": "Train. Compete. Develop.",
+    "heroDescription": "Take your game to the next level.",
+
+    "date": "January 15, 2027",
+    "location": "Main Sports Complex",
+    "time": "9:00 AM - 3:00 PM",
+    "cost": "FREE",
+
+    "description": "Join us for an exciting day of hockey development. This camp focuses on individual skill development, hockey IQ, game awareness and competitive training. Athletes will have the opportunity to challenge themselves, learn new skills and develop their game in a positive environment.",
+
+    "ageGroups": [
+        "U11",
+        "U13",
+        "U15",
+        "U17",
+        "U18"
+    ],
+
+    "waiverText": "A parent or legal guardian must review and complete the camp's official waiver before participation. Submitting this registration acknowledgement does not replace a signed waiver.",
+
+    "formEndpoint": "https://formspree.io/f/xjyryvdr",
+
+    "footerTitle": "HOCKEY DEVELOPMENT CAMP",
+    "footerText": "Train. Compete. Develop."
+}
